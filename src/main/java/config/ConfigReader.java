@@ -49,7 +49,7 @@ public class ConfigReader {
         String selectedEnv = (runtime !=null ) ? runtime : config.getDefaultEnv();
         System.out.println("selected environment is" + selectedEnv );
 
-        Map<String,EnvironmentConfig> environments = config.getEnvironments();
+        Map<String,EnvironmentConfig> environments = config.getEnvironment();
         EnvironmentConfig environmentConfig = getActiveEnvironmentOrNull(environments,selectedEnv);
         if(environmentConfig == null)
         {

@@ -12,7 +12,7 @@ public class RootConfig {
             return defaultEnv;
         }
 
-        public Map<String, EnvironmentConfig> getEnvironments() {
+        public Map<String, EnvironmentConfig> getEnvironment() {
             return environment;
         }
     }

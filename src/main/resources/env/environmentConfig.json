@@ -1,10 +1,10 @@
 {
   "defaultEnv" : "QA",
 
-  "environments" : {
+  "environment" : {
     "QA" : {
       "browserName" : "chrome",
-      "baseUrl" : "https://qa-parabank.parasoft.com/",
+      "baseUrl" : "https://parabank.parasoft.com/",
       "username" : "TestQAUser",
       "password" : "567894"
     },
